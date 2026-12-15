@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /options/
+Sitemap: https://afterdark.i4seer.com/sitemap.xml

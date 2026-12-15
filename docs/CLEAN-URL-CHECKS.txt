@@ -1,0 +1,30 @@
+CLEAN WEBSITE URLS — 15 DECEMBER 2026
+
+Public root: https://afterdark.i4seer.com/
+Catalog: https://afterdark.i4seer.com/books/
+Book pages: https://afterdark.i4seer.com/books/<book-slug>/
+
+The index.html files remain the static directory entry files on disk.
+All generated page links, canonical URLs, social/structured page URLs and
+sitemap entries use clean directory URLs. Assets use root-relative paths.
+The sitemap contains twelve public routes; thirty-three former preview
+pages point to their matching clean destinations.
+
+Automated check:
+python scripts/verify_site.py
+PASS: all twelve public routes, all thirty-three preview redirect targets,
+local assets, section anchors, canonical/social/structured URLs and sitemap.
+
+Web-server browser checks:
+- Opening /index.html lands on /.
+- The books menu lands on /books/.
+- Clicking The Dogman opens /books/the-dogman/ with its artwork and theme.
+- Opening /books/the-dogman/index.html?source=legacy#main lands on
+  /books/the-dogman/?source=legacy#main.
+- Opening /books lands on /books/, the static server's directory URL.
+- An old Collected Accounts preview book link opens /books/the-mothman/.
+
+The browser normalization of explicit index filenames uses JavaScript.
+The same content remains available at the old filename when JavaScript is
+unavailable, and its canonical URL identifies the clean directory address.
+No Git operations, deployment, GitHub settings or DNS changes were made.

@@ -6,7 +6,6 @@ from pathlib import Path
 import hashlib
 import html
 import json
-import os
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOKS = json.loads((ROOT / 'data/books.json').read_text(encoding='utf-8'))
@@ -35,18 +34,18 @@ def chrome(current, option):
     home = link(current, home_path(option))
     books = link(current, catalog_path())
     family_links = ''.join(f'<a href="{url}">{name}</a>' for name, url in FAMILY)
-    family_links += f'<a class="family-current" href="{home}" aria-current="true">After Dark</a>'
+    family_links += f'<a href="{home}" aria-current="true">After Dark</a>'
     home_current = ' aria-current="page"' if current == 'index.html' else ''
     books_current = ' aria-current="page"' if current == catalog_path() else ''
     return f'''<a class="skip" href="#main">Skip to content</a>
-<div class="chrome"><nav class="family" aria-label="Seer Press websites"><div class="shell family-inner"><a href="https://i4seer.com/">i4Seer Home</a><div class="family-links">{family_links}</div><details class="family-mobile"><summary>Collections</summary><nav aria-label="Other Seer websites">{family_links}</nav></details></div></nav>
+<div class="chrome"><nav class="sp-family-nav" aria-label="Seer Press websites"><div class="sp-family-inner"><a class="sp-family-home" href="https://i4seer.com/">i4Seer Home</a><div class="sp-family-links">{family_links}</div><details class="sp-family-mobile"><summary>Collections</summary><div class="sp-family-menu">{family_links}</div></details></div></nav>
 <header class="shell masthead">{brand(current, option)}<button class="menu-button" aria-controls="primary-nav" aria-expanded="false" type="button">Menu</button><nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="{home}"{home_current}>Home</a><a href="{books}"{books_current}>The books</a><a href="{home}#behind-the-legend">Behind the Legend</a><a href="{home}#the-seer">The Seer</a><a href="{home}#about">About</a></nav></header></div>'''
 
 
 def page(current, option, title, body, book=None):
     description = book['tagline'] if book else 'Standalone adult horror novels by B. Carter. Every legend started somewhere. Discover the Seer After Dark collection.'
     base = SITE.get('base_url', '').rstrip('/')
-    canonical = f'{base}/{current}' if base else ''
+    canonical = base + web_path(current) if base else ''
     metadata = f'<link rel="canonical" href="{e(canonical)}"><meta property="og:url" content="{e(canonical)}">' if canonical else ''
     if base:
         cover = book['cover'] if book else BOOKS[0]['cover']
@@ -63,7 +62,7 @@ def page(current, option, title, body, book=None):
     structured = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
     style = f' style="--book-accent:{book["accent"]}"' if book else ''
     save(current, f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#eee9db"><meta property="og:title" content="{e(title)} — Seer After Dark"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">{metadata}<title>{e(title)} — Seer After Dark</title><link rel="icon" href="{link(current, 'assets/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{asset(current, 'assets/site.css')}"><script src="{asset(current, 'assets/site.js')}" defer></script><script type="application/ld+json">{structured}</script></head><body class="archive"{style}>{chrome(current, option)}<main id="main">{body}</main>{footer(current, option)}</body></html>''')
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#eee9db"><meta property="og:title" content="{e(title)} — Seer After Dark"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">{metadata}<title>{e(title)} — Seer After Dark</title><link rel="icon" href="{link(current, 'assets/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{asset(current, 'assets/site.css')}"><link rel="stylesheet" data-seer-family href="{asset(current, 'assets/seer-family.css')}"><script src="{asset(current, 'assets/site.js')}" defer></script><script type="application/ld+json">{structured}</script></head><body class="archive"{style}>{chrome(current, option)}<main id="main">{body}</main>{footer(current, option)}</body></html>''')
 
 
 def catalog(current, option):
@@ -104,7 +103,17 @@ def save(path, text):
 
 
 def link(current, target):
-    return Path(os.path.relpath(ROOT / target, (ROOT / current).parent)).as_posix()
+    return web_path(target)
+
+
+def web_path(target):
+    """Convert an output filename to its public, root-relative website URL."""
+    path = Path(target).as_posix().lstrip('/')
+    if path == 'index.html':
+        return '/'
+    if path.endswith('/index.html'):
+        return '/' + path[:-len('index.html')]
+    return '/' + path
 
 
 def asset(current, target):
@@ -176,7 +185,7 @@ if __name__ == '__main__':
     base = SITE.get('base_url', '').rstrip('/')
     if base:
         paths = ['index.html', catalog_path()] + [book_path(DESIGN, book) for book in BOOKS]
-        entries = ''.join('<url><loc>' + e(base + '/' + path) + '</loc></url>' for path in paths)
+        entries = ''.join('<url><loc>' + e(base + web_path(path)) + '</loc></url>' for path in paths)
         save('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + entries + '</urlset>')
         save('robots.txt', 'User-agent: *\nAllow: /\nDisallow: /options/\nSitemap: ' + base + '/sitemap.xml')
     print(f'Built Collected Accounts: homepage, catalog and {len(BOOKS)} book pages; old preview links redirect to the selected site.')

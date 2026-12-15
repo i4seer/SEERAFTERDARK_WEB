@@ -1,4 +1,10 @@
 (() => {
+  // Old explicit filenames lead to the same clean routes as the navigation.
+  const cleanPath = window.location.pathname.replace(/\/index\.html$/, '/');
+  if (cleanPath !== window.location.pathname) {
+    window.location.replace(cleanPath + window.location.search + window.location.hash);
+    return;
+  }
   const button = document.querySelector('.menu-button');
   const nav = document.querySelector('.primary-nav');
   const close = () => {

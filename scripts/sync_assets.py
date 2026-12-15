@@ -47,7 +47,11 @@ for book in books:
     for field, section in [('tagline', 'FRONT TAGLINE'), ('blurb', 'BACK BLURB'),
                            ('closing', 'BACK CLOSING'), ('hook', 'BACK HOOK')]:
         if sections.get(section):
-            book[field] = sections[section]
+            value = sections[section]
+            # Keep author-approved wording corrections when source cover copy lags.
+            for previous, replacement in book.get('copy_replacements', {}).get(field, {}).items():
+                value = value.replace(previous, replacement)
+            book[field] = value
     book['source_copy'] = str(copy_path)
 
 font_names = ['AlfaSlabOne-Regular.ttf', 'AlfaSlabOne-OFL.txt',

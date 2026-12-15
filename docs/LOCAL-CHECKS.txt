@@ -18,7 +18,8 @@ Browser checks:
 - A former Collected Accounts book URL redirects to its new book page.
 - Temporary browser viewport override reset afterward.
 
-All selected pages use the paper-and-ink theme. Relative links work on a
-static server and support direct local file browsing. Publication details
+All selected pages use the paper-and-ink theme. Pages are previewed on a
+static web server, matching deployment. See CLEAN-URL-CHECKS.txt for the
+subsequent directory-URL update. Publication details
 remain unannounced. Production domain setup, retailer availability and
 external deployment were not checked or changed.

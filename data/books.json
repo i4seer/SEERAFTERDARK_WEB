@@ -8,7 +8,7 @@
     "accent": "#cf9b5a",
     "setting": "WEXFORD COUNTY, MICHIGAN • OCTOBER 2027",
     "tagline": "His father told the truth. David wished he hadn’t.",
-    "blurb": "At twelve, David Mercer believed a dog took his brother. Then his father told the sheriff how tall it was.\n\nForty years later, David finds a recording made in his mother’s kitchen the night his father asked the men to quit searching the woods. He hears a chair scrape. Then, through a window open just an inch for the cat, he hears his brother whistle.\n\nPaul had a chip in a front tooth. David would know that little break in the high note anywhere. He hears it again at the orchard gate after dark, and out of a habit he thought he’d lost at twelve, he whistles back.",
+    "blurb": "At twelve, David Mercer believed a dog took his brother. Then his father told the sheriff how tall it was.\n\nForty years later, David finds a recording made in his mother’s kitchen the night his father asked the men to quit searching the woods. He hears a chair scrape. Then, through a window open just an inch for the cat, he hears his brother whistle.\n\nDavid had chipped Paul’s right front tooth back in June when he caught him across the mouth with the reel on his fishing pole. David would know that little break in the high note anywhere. He hears it again at the orchard gate after dark, and out of a habit he thought he’d lost at twelve, he whistles back.",
     "closing": "The gate is open again.",
     "hook": "HIS BROTHER VANISHED.\nHIS FATHER SAW WHAT TOOK HIM.\nNOW IT KNOWS THE WAY HOME.",
     "status": "unannounced",
@@ -17,7 +17,12 @@
     "cover": "assets/covers/the-dogman.webp",
     "scene": "assets/scenes/the-dogman.webp",
     "thumb": "assets/scenes/the-dogman-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book01\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book01\\images-print\\cover-copy.txt",
+    "copy_replacements": {
+      "blurb": {
+        "Paul had a chip in a front tooth.": "David had chipped Paul’s right front tooth back in June when he caught him across the mouth with the reel on his fishing pole."
+      }
+    }
   },
   {
     "number": 2,
