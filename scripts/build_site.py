@@ -12,10 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BOOKS = json.loads((ROOT / 'data/books.json').read_text(encoding='utf-8'))
 SITE = json.loads((ROOT / 'data/site.json').read_text(encoding='utf-8'))
 DESIGN = {'class': 'archive', 'name': 'Collected Accounts'}
-FAMILY = [('Worlds', 'https://worlds.i4seer.com/'), ('Journey', 'https://journey.i4seer.com/'),
-          ('Frights', 'https://frights.i4seer.com/'), ('Warns', 'https://warns.i4seer.com/'),
-          ('Fairies', 'https://fairies.i4seer.com/'), ('Stories', 'https://stories.i4seer.com/'),
-          ('Let It In', 'https://letitin.i4seer.com/')]
+FAMILY = [('Worlds', 'https://worlds.i4seer.com/'), ('Journey', 'https://journey.i4seer.com/'), ('Frights', 'https://frights.i4seer.com/'), ('Fairies', 'https://fairies.i4seer.com/'), ('Stories', 'https://stories.i4seer.com/'), ('Warns', 'https://warns.i4seer.com/'), ('After Dark', 'https://afterdark.i4seer.com/'), ('Let It In', 'https://letitin.i4seer.com/')]
 e = lambda value: html.escape(str(value), quote=True)
 
 
@@ -34,8 +31,7 @@ def catalog_path():
 def chrome(current, option):
     home = link(current, home_path(option))
     books = link(current, catalog_path())
-    family_links = ''.join(f'<a href="{url}">{name}</a>' for name, url in FAMILY)
-    family_links += f'<a href="{home}" aria-current="true">After Dark</a>'
+    family_links = ''.join(f'<a href="{home}" aria-current="true">After Dark</a>' if name == 'After Dark' else f'<a href="{url}">{name}</a>' for name, url in FAMILY)
     home_current = ' aria-current="page"' if current == 'index.html' else ''
     books_current = ' aria-current="page"' if current == catalog_path() else ''
     return f'''<a class="skip" href="#main">Skip to content</a>
