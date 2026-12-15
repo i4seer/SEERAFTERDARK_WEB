@@ -19,6 +19,7 @@ class Page(HTMLParser):
         self.canonicals = []
         self.social_urls = []
         self.structured = []
+        self.redirect = False
         self.in_json = False
         self.chunk = ''
 
@@ -31,6 +32,8 @@ class Page(HTMLParser):
                 self.refs.append(attrs[key])
         if tag == 'link' and attrs.get('rel') == 'canonical':
             self.canonicals.append(attrs['href'])
+        if tag == 'meta' and attrs.get('http-equiv', '').lower() == 'refresh':
+            self.redirect = True
         if tag == 'meta' and attrs.get('property') == 'og:url':
             self.social_urls.append(attrs['content'])
         if tag == 'script' and attrs.get('type') == 'application/ld+json':
@@ -80,7 +83,7 @@ for path, page in pages.items():
         elif url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
             errors.append(f'{path}: missing anchor {ref}')
 
-public = {path: page for path, page in pages.items() if 'options' not in path.relative_to(ROOT).parts}
+public = {path: page for path, page in pages.items() if not page.redirect}
 expected = set()
 for path, page in public.items():
     relative = path.relative_to(ROOT).as_posix()

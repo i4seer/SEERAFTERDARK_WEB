@@ -3,6 +3,7 @@
 Writes local static pages; does not deploy or change the book project.
 """
 from pathlib import Path
+from update_collections import render_promotion, update as update_discovery
 import hashlib
 import html
 import json
@@ -62,7 +63,7 @@ def page(current, option, title, body, book=None):
     structured = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
     style = f' style="--book-accent:{book["accent"]}"' if book else ''
     save(current, f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#eee9db"><meta property="og:title" content="{e(title)} — Seer After Dark"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">{metadata}<title>{e(title)} — Seer After Dark</title><link rel="icon" href="{link(current, 'assets/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{asset(current, 'assets/site.css')}"><link rel="stylesheet" data-seer-family href="{asset(current, 'assets/seer-family.css')}"><script src="{asset(current, 'assets/site.js')}" defer></script><script type="application/ld+json">{structured}</script></head><body class="archive"{style}>{chrome(current, option)}<main id="main">{body}</main>{footer(current, option)}</body></html>''')
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#eee9db"><meta property="og:title" content="{e(title)} — Seer After Dark"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">{metadata}<title>{e(title)} — Seer After Dark</title><link rel="icon" href="{link(current, 'assets/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{asset(current, 'assets/site.css')}"><link rel="stylesheet" data-seer-family href="{asset(current, 'assets/seer-family.css')}"><script src="{asset(current, 'assets/site.js')}" defer></script><script type="application/ld+json">{structured}</script></head><body class="archive"{style}>{chrome(current, option)}<main id="main">{body}{render_promotion(ROOT)}</main>{footer(current, option)}</body></html>''')
 
 
 def catalog(current, option):
@@ -132,9 +133,7 @@ def brand(current, option):
 
 
 def footer(current, option):
-    more = ''.join(f'<a href="{url}">{name}</a>' for name, url in FAMILY[-4:])
-    return f'''<aside class="more-series"><div class="shell"><p class="small">There are other ways into the dark.</p><nav class="more-links" aria-label="More Seer collections">{more}<a href="https://i4seer.com/series/">All collections</a></nav></div></aside>
-<footer class="footer"><div class="shell"><div>{brand(current, option)}<p>Standalone adult horror by B. Carter.<br>Every legend started somewhere.</p></div><nav class="footer-links" aria-label="Publisher and contact"><a href="https://i4seer.com/">Seer Press</a><a href="mailto:press@i4seer.com">Press &amp; rights</a><a href="mailto:authors@i4seer.com">Write to the author</a></nav></div><div class="shell footer-base">© 2026 Institute for Seer LLC · Fiction inspired by legends. Historical essays follow the stories.</div></footer>'''
+    return f'''<footer class="footer"><div class="shell"><div>{brand(current, option)}<p>Standalone adult horror by B. Carter.<br>Every legend started somewhere.</p></div><nav class="footer-links" aria-label="Publisher and contact"><a href="https://i4seer.com/series/">All Seer Press series</a><a href="https://i4seer.com/">Seer Press</a><a href="mailto:press@i4seer.com">Press &amp; rights</a><a href="mailto:authors@i4seer.com">Write to the author</a></nav></div><div class="shell footer-base">© 2026 Institute for Seer LLC · Fiction inspired by legends. Historical essays follow the stories.</div></footer>'''
 
 
 def book_card(current, option, book, archive=False):
@@ -189,3 +188,7 @@ if __name__ == '__main__':
         save('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + entries + '</urlset>')
         save('robots.txt', 'User-agent: *\nAllow: /\nDisallow: /options/\nSitemap: ' + base + '/sitemap.xml')
     print(f'Built Collected Accounts: homepage, catalog and {len(BOOKS)} book pages; old preview links redirect to the selected site.')
+
+# Keep the shared publisher collage and directory redirect on every build.
+if __name__ == "__main__":
+    update_discovery(ROOT)
