@@ -1,0 +1,306 @@
+{
+  "refreshed": "2026-12-14",
+  "source_project": "C:\\SEERAFTERDARK",
+  "assets": [
+    {
+      "source": "C:\\SEERAFTERDARK\\book01\\images-print\\cover-front.png",
+      "output": "assets/covers/the-dogman.webp",
+      "source_sha256": "c56b2d6254e46a551606044e597b19ebb4285bec59057d86cc493eb99493154a",
+      "output_sha256": "c056670264c53c530219ba96b699b05100e09c1227c8fbfa7b40d59f4e37dde2",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book01\\images-print\\background-master.png",
+      "output": "assets/scenes/the-dogman.webp",
+      "source_sha256": "dcb76f7c32bdcc512033696f9929deb5cdcd677399f7fbe628e380984cb2c1ef",
+      "output_sha256": "caecf94ab45ae1661665415092ab96e29bc8da922689032dab4eb1fb3edbced9",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book01\\images-print\\background-master.png",
+      "output": "assets/scenes/the-dogman-thumb.webp",
+      "source_sha256": "dcb76f7c32bdcc512033696f9929deb5cdcd677399f7fbe628e380984cb2c1ef",
+      "output_sha256": "1484eda325f141aee34ab53201b23af802fe26c7ec018e98a90636ef4b5dab02",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book02\\images-print\\cover-front.png",
+      "output": "assets/covers/the-van-meter-visitor.webp",
+      "source_sha256": "9bfe0f2a68f22659b065282f17b9b74ef8b6b0cdc0dea5abd6f18b7b681e1045",
+      "output_sha256": "f77415a868d5cc1eec368d6188234165d03a261e6f7862ca0c4e4b911b8b1955",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book02\\images-print\\background-master.png",
+      "output": "assets/scenes/the-van-meter-visitor.webp",
+      "source_sha256": "41f9adadf941c413574d33c6bf0308f48cc0b895cc87937bb9f24bf3dc2ffd89",
+      "output_sha256": "8f1b0c5ab59bc1c20324f6e3ddd7e009f5f723cff39c503e3c6a41d88d10a857",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book02\\images-print\\background-master.png",
+      "output": "assets/scenes/the-van-meter-visitor-thumb.webp",
+      "source_sha256": "41f9adadf941c413574d33c6bf0308f48cc0b895cc87937bb9f24bf3dc2ffd89",
+      "output_sha256": "c7b74a62a427caa7c7f1246367408e6b9a443ddfd737c24fc4254c156fc686a5",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book03\\images-print\\cover-front.png",
+      "output": "assets/covers/the-mothman.webp",
+      "source_sha256": "4297792174dc6ccdd55093d24f02fa44d5bf68b5960e1414900fdbdd10f343ef",
+      "output_sha256": "42c2918dd64c5f7c19437e132665423dc0fbed9388436f2ec92c502cb98d2b84",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book03\\images-print\\background-master.png",
+      "output": "assets/scenes/the-mothman.webp",
+      "source_sha256": "68476acfd54c2b18ee78db732faa547d5c7216b59b3ba2bd561c0991a3131578",
+      "output_sha256": "1269f8d13b8f186de514301f4267f74262e5e115c739d30045f2a704d0ba7d79",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book03\\images-print\\background-master.png",
+      "output": "assets/scenes/the-mothman-thumb.webp",
+      "source_sha256": "68476acfd54c2b18ee78db732faa547d5c7216b59b3ba2bd561c0991a3131578",
+      "output_sha256": "200d8cf1c54a6abbe6f8454f5791a164e3a504b850dec557bd81db12cfc1374e",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book04\\images-print\\cover-front.png",
+      "output": "assets/covers/the-bell-witch.webp",
+      "source_sha256": "87bd5a401235c8d16438f9b384c062a8d0235b540bbd7f16f5103a59ccbfa2d3",
+      "output_sha256": "4f05955be379ba84bf457071bedf5f1f2699fbcc57db672581b1052c07c79bfb",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book04\\images-print\\background-master.png",
+      "output": "assets/scenes/the-bell-witch.webp",
+      "source_sha256": "bbc17307fb13732b10cffee7579cb30f9c22c56626191d0377d639c363151f01",
+      "output_sha256": "ead0af5052bcf3b3a78456068138798a7554457f96773b7181c0a792f85e4dc1",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book04\\images-print\\background-master.png",
+      "output": "assets/scenes/the-bell-witch-thumb.webp",
+      "source_sha256": "bbc17307fb13732b10cffee7579cb30f9c22c56626191d0377d639c363151f01",
+      "output_sha256": "ba1d9b83aa225f6ef03f00ca04db1c2d9268c9a5b7c371a3a13a3ebdcbe88d00",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book05\\images-print\\cover-front.png",
+      "output": "assets/covers/the-lost-ship.webp",
+      "source_sha256": "bd465fe30795e9438c30a815540ea00cc7c5bb09258fe1d3751486967a09dffb",
+      "output_sha256": "2cdca3977fbc3b8e1fef3f58430fd13ae9c58ad660b6f91ac1a8a4aa947c24c6",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book05\\images-print\\background-master.png",
+      "output": "assets/scenes/the-lost-ship.webp",
+      "source_sha256": "fa5343c1ac8a6ea9dc743b18bc9d8d6fa9a4049304107995abd5a00c2b0791dc",
+      "output_sha256": "c4e4ad4b4ab99a906e0c2c705362748b2f36f65e601ef03400a4d43afa49f9ff",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book05\\images-print\\background-master.png",
+      "output": "assets/scenes/the-lost-ship-thumb.webp",
+      "source_sha256": "fa5343c1ac8a6ea9dc743b18bc9d8d6fa9a4049304107995abd5a00c2b0791dc",
+      "output_sha256": "37cf1c2adcbcb68e7d5dfcd1f441077a7c5def2e09321e2f12eb160c9755ae74",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book06\\images-print\\cover-front.png",
+      "output": "assets/covers/the-jersey-devil.webp",
+      "source_sha256": "dd56f2ef852e7188427d3eecab374e4b5af0e5de59ab58c30151bd5a15b630ce",
+      "output_sha256": "e5a881bf291c2615fcc1d4257b90eec03b6d4d752f45817dc416157479503294",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book06\\images-print\\background-master.png",
+      "output": "assets/scenes/the-jersey-devil.webp",
+      "source_sha256": "a8c58d0195f18d70c267373b10a0befb9e2e406a6c8aed9b9647b31477d0c701",
+      "output_sha256": "6bb6c284b426c6006e65f1ca0c11d44960d7ccd60baba3ba75249d610f923842",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book06\\images-print\\background-master.png",
+      "output": "assets/scenes/the-jersey-devil-thumb.webp",
+      "source_sha256": "a8c58d0195f18d70c267373b10a0befb9e2e406a6c8aed9b9647b31477d0c701",
+      "output_sha256": "f5cdedb25ec34f0fc141afeb584fb7e5ea02a0f67601d5cb576ee462ca8862be",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book07\\images-print\\cover-front.png",
+      "output": "assets/covers/the-missing-trail.webp",
+      "source_sha256": "1ea68ee33f577eedb218c3824da65f9ae9097749d7b2fe7cd06047b26df98bd1",
+      "output_sha256": "434e03ba7ffd1412742265c9a88c0420072bda01488c27cddc1eda729e68f7bd",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book07\\images-print\\background-master.png",
+      "output": "assets/scenes/the-missing-trail.webp",
+      "source_sha256": "f4a2b314be1c912b649548b93463883d9b04b8404516999cf330683d6ab5099f",
+      "output_sha256": "8a4a9d26a2407b1ff42bc3784cbb24d697bad601fed55792bb59dc829cdf4ae6",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book07\\images-print\\background-master.png",
+      "output": "assets/scenes/the-missing-trail-thumb.webp",
+      "source_sha256": "f4a2b314be1c912b649548b93463883d9b04b8404516999cf330683d6ab5099f",
+      "output_sha256": "ec0b9ff15cd8056cec6b907a66d0924a2d2462fe5893a6a412af1021de90a2fb",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book08\\images-print\\cover-front.png",
+      "output": "assets/covers/the-black-eyed-children.webp",
+      "source_sha256": "0d702b9bc1fc7ac9b1c9c8b98bc1655b7ff4d4595c0ac5651c38fdab1bbc56c6",
+      "output_sha256": "b01f6673c28f5a45de41b1b4523a7a2b74ae6e3c008e48dc7adfa8b88e842628",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book08\\images-print\\background-master.png",
+      "output": "assets/scenes/the-black-eyed-children.webp",
+      "source_sha256": "6380101029106999cd9555a98977d9be9c074c1e48341b09dfa7e6b21ad3a92d",
+      "output_sha256": "68fe583a531be07b9fe4ab4cb6ba6c80eafdc51f2797d77745dbdf7c88dfdcf6",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book08\\images-print\\background-master.png",
+      "output": "assets/scenes/the-black-eyed-children-thumb.webp",
+      "source_sha256": "6380101029106999cd9555a98977d9be9c074c1e48341b09dfa7e6b21ad3a92d",
+      "output_sha256": "f079807aa5f291f67645a50c35326d080b42bebf5b07908d4a8562b4295077c8",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book09\\images-print\\cover-front.png",
+      "output": "assets/covers/the-flatwoods-monster.webp",
+      "source_sha256": "2c4de8cb60bbc3e06eade0804737ddff2c1a78d2691d794313c5b82299d5b35e",
+      "output_sha256": "266b79059671da21fabbbd28e61c80e730749fdb5fcd87ef89d2a2dc120b9fda",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book09\\images-print\\background-master.png",
+      "output": "assets/scenes/the-flatwoods-monster.webp",
+      "source_sha256": "819eeab0df0871f49ae1d864449292b90317a54ac884b4be17b43297422c464f",
+      "output_sha256": "21bf1fd3bea5d42cd554e649330e4c03a199d68f726039c5ad943759ed2b4381",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book09\\images-print\\background-master.png",
+      "output": "assets/scenes/the-flatwoods-monster-thumb.webp",
+      "source_sha256": "819eeab0df0871f49ae1d864449292b90317a54ac884b4be17b43297422c464f",
+      "output_sha256": "c4863a91c4f21610e1e0c7f7236e3963bf1344e7a60d04970dec120a72668ea1",
+      "dimensions": [
+        640,
+        470
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book10\\images-print\\cover-front.png",
+      "output": "assets/covers/the-devils-footprints.webp",
+      "source_sha256": "f7c8abaef85bde88438b74d66f2deabc3e9af5010ae77184fe5b53e33d365fb9",
+      "output_sha256": "a5c5958c00d7fd10a01fa4f582f319587539e522d05cba86a25d98d4fec2b7dc",
+      "dimensions": [
+        900,
+        1440
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book10\\images-print\\background-master.png",
+      "output": "assets/scenes/the-devils-footprints.webp",
+      "source_sha256": "a5499d18d7eced7d63de816e9a5875c0677987e9b9681f696721bb22446f6283",
+      "output_sha256": "3ba079810bd74c6c5fb8fdbb01ca1a90ab56800a0aeee290ebd2ffbf80e00203",
+      "dimensions": [
+        1800,
+        1322
+      ]
+    },
+    {
+      "source": "C:\\SEERAFTERDARK\\book10\\images-print\\background-master.png",
+      "output": "assets/scenes/the-devils-footprints-thumb.webp",
+      "source_sha256": "a5499d18d7eced7d63de816e9a5875c0677987e9b9681f696721bb22446f6283",
+      "output_sha256": "388838c09d850a2db18900dfba05f6a34c908a0848600959d4321b7dbc119775",
+      "dimensions": [
+        640,
+        470
+      ]
+    }
+  ]
+}

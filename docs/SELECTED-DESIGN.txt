@@ -1,0 +1,27 @@
+SELECTED DESIGN — COLLECTED ACCOUNTS
+15 December 2026
+
+Brian chose Collected Accounts, the paper-and-ink design from the three
+After Dark options. The main index is now the series homepage.
+
+Preserved:
+- Warm paper, forest ink, rust and the cover-inspired type treatment.
+- The Dogman, The Lost Ship and The Bell Witch in the fanned-cover hero.
+- Ten standalone book descriptions and each book's own background scene.
+- Behind the Legend, the recurring collector, author and publisher content.
+- The i4Seer family navigation and direct links to the seven other series.
+- Unannounced publication status pending confirmed editions and dates.
+
+Changed for the selected site:
+- The comparison screen and local-preview ribbon have been removed.
+- The selected homepage is index.html at the website root.
+- There is a dedicated books/index.html catalog linked from the main menu.
+- Book pages use books/<book-slug>/index.html.
+- Old preview links redirect to the selected homepage or matching book.
+- scripts/build_site.py rebuilds only the selected website and redirects.
+- The old build_options.py command also builds this selected site.
+- The main pages no longer carry the design-review noindex metadata.
+- Domain-dependent metadata is generated only after base_url is configured.
+
+The original design options were backed up before promotion. The other
+series websites, source books, Git state and hosting were not changed.

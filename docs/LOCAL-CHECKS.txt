@@ -1,0 +1,24 @@
+COLLECTED ACCOUNTS — LOCAL CHECKS
+15 December 2026
+
+Selected pages: 12 (homepage, dedicated catalog, ten individual book pages).
+Old preview redirects: 33 (three former homepages and thirty book pages).
+Internal file and anchor checks: no missing targets.
+Structured Book/BookSeries data: valid JSON on all twelve selected pages.
+Python builders: compile successfully; the selected builder ran successfully.
+All ten exported covers match the artwork from the reviewed design package.
+
+Browser checks:
+- Main index directly opens Collected Accounts with no comparison ribbon.
+- Homepage and catalog viewed at normal desktop width.
+- The Lost Ship detail page opens from the catalog with its own background.
+- Homepage and catalog checked at a 390-pixel phone viewport; no document
+  horizontal overflow.
+- Mobile menu opens, links to the catalog, and is closed on the new page.
+- A former Collected Accounts book URL redirects to its new book page.
+- Temporary browser viewport override reset afterward.
+
+All selected pages use the paper-and-ink theme. Relative links work on a
+static server and support direct local file browsing. Publication details
+remain unannounced. Production domain setup, retailer availability and
+external deployment were not checked or changed.

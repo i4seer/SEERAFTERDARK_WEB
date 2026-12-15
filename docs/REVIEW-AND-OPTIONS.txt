@@ -1,0 +1,147 @@
+SEER AFTER DARK — REVIEW AND DESIGN OPTIONS
+14 December 2026
+
+RECOMMENDATION
+Use The Night Road as the basis for the finished After Dark site. Its forest
+green, amber and bone come from The Dogman cover and scene. It has the clear
+cover browsing of the other Seer sites, with the restrained dread and adult
+voice this collection needs. The main illustration is a real place from a
+book, rather than a generic horror collage.
+
+EXISTING SITE REVIEW
+The local homepages, navigation, book presentation, copy and styles were
+reviewed in the following website folders. This is a local design and
+content review, not a report on deployed sites or retailer availability.
+
+SEERFAIRIES_WEB
+Strong cover-derived colors, a generous scene-led introduction, distinct
+book artwork and an easy path to the catalog. This is the closest useful
+structural reference. After Dark should retain that clarity while using
+adult witness accounts, darker scenes and its own typography. Fairy lore
+and rules do not belong in this collection.
+
+SEERFRIGHTS_WEB
+A direct danger hook, atmospheric scenes and an immediately readable cover
+shelf. Useful for browsing. Its younger-reader positioning does not apply
+to After Dark, whose violence and psychological horror are written for
+adults.
+
+SEERWARNS_WEB
+Quiet literary dread and confident serif hierarchy suit ordinary people
+making consequential choices. After Dark can borrow the restraint, but
+its locations and narrators vary; it does not need Warns' shared-town
+directory, map or Harmon-centered navigation.
+
+SEERWORLDS_WEB
+Clear exploration links, large art and a separation between books and
+development updates. The clarity transfers well. The playful curiosity
+and brighter engraved-world character would weaken After Dark's tone.
+
+SEERJOURNEYS_WEB
+Road and map imagery supports an ordered, completed reading journey.
+After Dark has roads too, but each novel is independent. A road can be a
+visual motif without implying that readers must begin with Book 1 or that
+these ten manuscripts constitute a finished published series.
+
+SEERTheSeries_WEB / Seer Stories
+Each standalone title has room for its own premise, scene and palette.
+This is a useful model for the ten book detail pages. All three options
+use each book's own background rather than repeating one scene throughout.
+
+SEERLETITIN_WEB
+Strong cinematic adult horror with charcoal, ivory and orange. Its clear
+book statuses and striking imagery are relevant. After Dark's witness
+voices, independent legends and historical essays provide a different
+identity; its presentation should not imply Let It In's connected plot.
+
+SEERWEB / i4Seer
+The common family bar provides a way home and direct links between the
+collections. All options include that same role: i4Seer Home, the seven
+existing series, and an active local After Dark link. The other websites
+have been left unchanged during this options review.
+
+AFTER DARK: WHAT THE BOOKS ESTABLISH
+Sources: README.md, SERIES_BIBLE.md, description.md, the ten metadata files
+and each book's approved images-print/cover-copy.txt in C:\SEERAFTERDARK.
+
+Author: B. Carter. Publisher: Seer Press.
+Tagline: Every legend started somewhere.
+Audience: adult supernatural and psychological horror.
+Structure: ten completed standalone novels, readable in any order. The
+source also has planning material for further books. Each completed novel
+has a separate Behind the Legend essay after the fiction.
+
+Each narrator is an ordinary person with work, family and something at
+stake. The Seer is an older woman who collects and preserves accounts.
+She appears quietly in ordinary roles and does not resolve the danger.
+The earliest account can matter more than a later, tidier explanation.
+
+Historical material belongs to the separate essay. The fiction should
+not be promoted as an authenticated case or a solved disappearance.
+
+The source says no edition, date or ISBN has been assigned. These local
+previews feature the ten manuscripts for design review and label their
+publication details unannounced. No Amazon links or release dates have
+been invented. A final public catalog can follow the existing house
+pattern of published books plus clearly labeled development news once
+publication information is available.
+
+VISUAL LANGUAGE IN THE SUPPLIED ART
+The covers pair restrained, unsettling scenes with large bone-colored
+serif lettering. Their strongest shared feature is a familiar place that
+feels wrong: a gate, hallway, van, bedroom, wreck, trailer, culvert, motel
+office, workshop cart or plow truck. The visual direction should give
+these settings room rather than adding unrelated monsters or symbols.
+
+The Dogman supplies autumn amber and forest shadow. The Lost Ship supplies
+deep teal. The Mothman and The Devil's Footprints supply cold blue, with
+isolated red eyes or warm lamps. All three designs preserve the original
+cover proportions and use the clean background-master images for scenes.
+
+Font choices are local, licensed files supplied with the books:
+Alfa Slab One for cover-related display type; Charter for readable prose.
+Collected Accounts uses Charter for its main editorial headings and keeps
+the heavier cover type in the series brand and selected feature headings.
+
+OPTION 1 — THE NIGHT ROAD (RECOMMENDED)
+Visual: dark forest green, bone lettering, autumn amber, quiet borders.
+Opening: The Dogman's orchard scene beside a large tagline, with its cover
+visible as a separate object. A ten-cover shelf follows.
+Strength: clear identity, strong browsing, close family resemblance to
+the other Seer websites. It feels adult without relying on decoration.
+Tradeoff: gives one scene a leading role rather than displaying several
+large settings in the first screen.
+Best for: the main long-term series site.
+
+OPTION 2 — COLLECTED ACCOUNTS
+Visual: warm paper, forest ink, rust, comfortable serif hierarchy.
+Opening: three real covers arranged as a collection. The catalog pairs a
+cover with its narrator's hook, setting and description link.
+Strength: the clearest connection to witnesses, preserved accounts and
+the historical essays. The light background gives long descriptions room.
+Tradeoff: less immediately cinematic; reads as literary horror rather
+than a late-night visual experience.
+Best for: a reader-focused library of novels and historical context.
+
+OPTION 3 — THE LAST LIGHT
+Visual: cold blue, bone, restrained red, wide background scenes.
+Opening: The Mothman's ferry/van scene, then large links into the woods,
+house, water and winter, followed by the full cover catalog.
+Strength: gives the supplied backgrounds the strongest role and creates
+the most atmospheric introduction.
+Tradeoff: the longest homepage; needs more image loading before readers
+reach the complete cover shelf.
+Best for: a cinematic horror identity built around unsettling places.
+
+WHAT HAS BEEN DELIVERED
+A comparison homepage, three complete option homepages and ten book pages
+per option: 34 HTML pages total. All ten front covers and clean scenes are
+included as optimized local assets. Each book page has the approved cover
+description, narrator, setting, reading guidance and publication note.
+Mobile navigation, keyboard focus, reduced-motion support, relative links
+and local fonts are included. Source artwork paths and hashes are recorded
+in asset-sources.json. Full manuscript files are not part of the package.
+
+Choosing an option does not require a new hosting decision. The final
+direction can later use the same static website approach as the other
+Seer series, under a confirmed domain chosen by the owner.
