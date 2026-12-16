@@ -37,6 +37,17 @@ def directory_redirect():
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All Seer Press series</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{DIRECTORY_URL}"><meta http-equiv="refresh" content="0;url={DIRECTORY_URL}"></head><body><main><h1>All Seer Press series</h1><p><a href="{DIRECTORY_URL}">Explore the full collection at i4Seer</a></p></main></body></html>\n'''
 
 
+def _external_tabs(raw, host):
+    """Set link targets after inserting the publisher navigation and collage."""
+    def apply_target(match):
+        tag = match[0]
+        if urlsplit(match[1]).hostname == host or ' target=' in tag:
+            return tag
+        return tag[:-1] + ' target="_blank" rel="noopener noreferrer">'
+
+    return re.sub(r'<a\b[^>]*\shref="(https?://[^"]+)"[^>]*>', apply_target, raw)
+
+
 def _footer(raw):
     match = re.search(r'<footer\b.*?</footer>', raw, re.S)
     if not match:
@@ -91,6 +102,10 @@ def update(root=None):
     if not config_path.exists():
         raise FileNotFoundError('Shared discovery requires ' + str(config_path))
     config = json.loads(config_path.read_text(encoding='utf-8'))
+    books = json.loads((root / 'data/books.json').read_text(encoding='utf-8'))
+    new_tab_pages = {f'books/{book["slug"]}/index.html' for book in books if book.get('external_links_new_tab')}
+    site = json.loads((root / 'data/site.json').read_text(encoding='utf-8'))
+    host = urlsplit(site['base_url']).hostname
     preview = render_promotion(root, config)
     css = '/assets/seer-collections/collections.css'
     version = hashlib.sha256((root / css.lstrip('/')).read_bytes()).hexdigest()[:12]
@@ -133,6 +148,8 @@ def update(root=None):
             raw = _footer(raw)
             if show or '<footer' in raw:
                 raw = raw.replace('</head>', css_tag + '</head>', 1)
+            if relative in new_tab_pages:
+                raw = _external_tabs(raw, host)
             write(path, raw)
             processed += 1
     write(root / 'other-series/index.html', directory_redirect())

@@ -3,6 +3,7 @@
     "number": 1,
     "title": "The Dogman",
     "slug": "the-dogman",
+    "external_links_new_tab": true,
     "narrator": "David Mercer",
     "fear": "Woods and pursuit",
     "accent": "#cf9b5a",
@@ -35,7 +36,7 @@
         {
           "label": "The Michigan DNR’s Wildtalk podcast",
           "url": "https://michigandnr.buzzsprout.com/1808556/episodes/9281304-the-legend-of-the-michigan-dogman",
-          "note": "Rachel Clark of the Michigan History Center traces the Wexford County stories and explains where the sevens come in."
+          "note": "The Dogman segment starts at 13:30. Rachel Clark of the Michigan History Center traces the Wexford County stories and explains where the sevens come in."
         },
         {
           "label": "Steve Cook on WCMU Public Media",
