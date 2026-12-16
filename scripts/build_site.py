@@ -58,8 +58,11 @@ def page(current, option, title, body, book=None):
         schema['url'] = canonical
     structured = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
     style = f' style="--book-accent:{book["accent"]}"' if book else ''
+    index_css = ''
+    if current == home_path(option):
+        index_css = f'<link rel="stylesheet" href="{asset(current, "assets/folklore-index.css")}">'
     save(current, f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#eee9db"><meta property="og:title" content="{e(title)} — Seer After Dark"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">{metadata}<title>{e(title)} — Seer After Dark</title><link rel="icon" href="{link(current, 'assets/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{asset(current, 'assets/site.css')}"><link rel="stylesheet" data-seer-family href="{asset(current, 'assets/seer-family.css')}"><script src="{asset(current, 'assets/site.js')}" defer></script><script type="application/ld+json">{structured}</script></head><body class="archive"{style}>{chrome(current, option)}<main id="main">{body}{render_promotion(ROOT)}</main>{footer(current, option)}</body></html>''')
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#eee9db"><meta property="og:title" content="{e(title)} — Seer After Dark"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website">{metadata}<title>{e(title)} — Seer After Dark</title><link rel="icon" href="{link(current, 'assets/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{asset(current, 'assets/site.css')}"><link rel="stylesheet" data-seer-family href="{asset(current, 'assets/seer-family.css')}">{index_css}<script src="{asset(current, 'assets/site.js')}" defer></script><script type="application/ld+json">{structured}</script></head><body class="archive"{style}>{chrome(current, option)}<main id="main">{body}{render_promotion(ROOT)}</main>{footer(current, option)}</body></html>''')
 
 
 def catalog(current, option):
@@ -140,8 +143,21 @@ def book_card(current, option, book, archive=False):
 
 
 def legend(current, option):
-    book = BOOKS[2] if option['class'] != 'archive' else BOOKS[4]
-    return f'''<section class="section legend-section" id="behind-the-legend"><div class="shell feature-split"><figure>{img(current, book, 'scene')}<figcaption>From the cover artwork for {e(book['title'])}.</figcaption></figure><div class="prose"><p class="eyebrow">Behind the Legend</p><h2>The story ends.<br>The questions don’t.</h2><p class="lede">Each novel is followed by a separate essay exploring the legend behind the fiction.</p><p>The fiction follows one witness through a nightmare. The essay turns to the historical record, the accounts people passed on, and the place where the novel began inventing.</p><p>The books keep the invented story and the historical essay distinct, giving each room to be read on its own terms.</p><a class="text-link" href="{link(current, book_path(option, book))}">Explore {e(book['title'])}</a></div></div></section>'''
+    featured = BOOKS[2] if option['class'] != 'archive' else BOOKS[4]
+    links = ''.join(
+        f'<li><a href="{link(current, book_path(option, book))}#original-folklore">'
+        f'<span class="number">{book["number"]:02}</span><span>{e(book["title"])}</span></a></li>'
+        for book in BOOKS if book.get('folklore')
+    )
+    return f'''<section class="section legend-section" id="behind-the-legend">
+<div class="shell feature-split">
+<figure>{img(current, featured, 'scene')}<figcaption>From the cover artwork for <a href="{link(current, book_path(option, featured))}">{e(featured['title'])}</a>.</figcaption></figure>
+<div class="prose"><p class="eyebrow">Behind the Legend</p><h2>The story ends.<br>The questions don’t.</h2>
+<p class="lede">Each novel ends with an essay about the legend that inspired it. Choose a book for a short account of the folklore and a look at the sources.</p>
+<nav class="folklore-index" aria-labelledby="folklore-index-heading">
+<h3 class="eyebrow" id="folklore-index-heading">Original folklore by book</h3>
+<ol>{links}</ol>
+</nav></div></div></section>'''
 
 
 def collector():
@@ -152,8 +168,25 @@ def author():
     return '''<section class="section" id="about"><div class="shell author-grid"><div class="quote-block"><p class="eyebrow">B. Carter · Seer Press</p><blockquote>“I write the kind of books I enjoy — full of wonder, big questions, and just enough answers to keep the pages turning.”</blockquote><a class="text-link" href="https://i4seer.com/about/">About the author</a></div><div class="prose"><p class="eyebrow">The collection</p><h2>Familiar places.<br>Lasting fear.</h2><p>Seer After Dark takes legends and strange encounters into the lives of people with families, work and good reasons to keep listening when they should leave.</p><p>Each novel has its own narrator, setting and complete story. The books are written for adult readers and include supernatural danger, psychological horror and consequential violence.</p><a class="text-link" href="mailto:press@i4seer.com">Contact Seer Press</a></div></div></section>'''
 
 
+def folklore_section(folklore):
+    paragraphs = ''.join(f'<p>{e(p)}</p>' for p in folklore['paragraphs'])
+    sources = ''.join(
+        f'<p><a href="{e(source["url"])}"><strong>{e(source["label"])}</strong></a>'
+        f'<br>{e(source["note"])}</p>'
+        for source in folklore['sources']
+    )
+    return f"""<section class="section" id="original-folklore" aria-labelledby="folklore-title">
+<div class="shell author-grid">
+<div class="prose"><p class="eyebrow">Original folklore</p>
+<h2 id="folklore-title">{e(folklore['title'])}</h2>{paragraphs}</div>
+<div class="collector-copy"><h3 class="eyebrow">{e(folklore.get('sources_heading', 'Listen and read'))}</h3>{sources}</div>
+</div></section>"""
+
+
 def book_page(option, book):
     current = book_path(option, book)
+    folklore = book.get('folklore')
+    folklore_link = '<a href="#original-folklore">Original folklore</a>' if folklore else ''
     body = f'<section class="book-hero">{img(current, book, "scene", True)}<div class="shell"><p class="eyebrow">Seer After Dark · Book {book["number"]:02}</p><h1>{e(book["title"])}</h1></div></section>'
     description = ''.join('<p>' + e(p) + '</p>' for p in book['blurb'].split('\n\n'))
     published = book.get('status') == 'published'
@@ -162,8 +195,10 @@ def book_page(option, book):
         availability = '<div class="actions">' + ''.join(f'<a class="button" href="{e(book[key])}" target="_blank" rel="noopener">{label} on Amazon</a>' for key, label in editions) + '</div>' if editions else '<p class="publication-status">Edition links to be confirmed.</p>'
     else:
         availability = '<p class="publication-status">Publication details to be announced.</p>'
-    body += f'''<section class="section"><div class="shell book-layout"><aside>{img(current, book, cls='detail-cover')}<p class="caption">Seer After Dark · Book {book['number']:02}<br>A standalone adult horror novel.</p></aside><article class="book-description"><p class="eyebrow">{e(book['setting'])}</p><p class="tagline">{e(book['tagline'])}</p><div class="blurb">{description}</div><p class="closing">{e(book['closing'])}</p>{availability}<dl class="book-facts"><div><dt>Narrator</dt><dd>{e(book['narrator'])}</dd></div><div><dt>Horror</dt><dd>{e(book['fear'])}</dd></div><div><dt>Reading order</dt><dd>Read in any order</dd></div><div><dt>After the fiction</dt><dd>Behind the Legend essay</dd></div></dl><nav class="book-next" aria-label="Explore the collection"><a href="{link(current, catalog_path())}#books">All ten novels</a><a href="{link(current, book_path(option, BOOKS[book['number'] % len(BOOKS)]))}">Explore another story</a></nav></article></div></section>'''
+    body += f'''<section class="section"><div class="shell book-layout"><aside>{img(current, book, cls='detail-cover')}<p class="caption">Seer After Dark · Book {book['number']:02}<br>A standalone adult horror novel.</p></aside><article class="book-description"><p class="eyebrow">{e(book['setting'])}</p><p class="tagline">{e(book['tagline'])}</p><div class="blurb">{description}</div><p class="closing">{e(book['closing'])}</p>{availability}<dl class="book-facts"><div><dt>Narrator</dt><dd>{e(book['narrator'])}</dd></div><div><dt>Horror</dt><dd>{e(book['fear'])}</dd></div><div><dt>Reading order</dt><dd>Read in any order</dd></div><div><dt>After the fiction</dt><dd>Behind the Legend essay</dd></div></dl><nav class="book-next" aria-label="Explore the collection"><a href="{link(current, catalog_path())}#books">All ten novels</a>{folklore_link}<a href="{link(current, book_path(option, BOOKS[book['number'] % len(BOOKS)]))}">Explore another story</a></nav></article></div></section>'''
     body += '<section class="section legend-section"><div class="shell feature-split"><figure>' + img(current, book, 'scene') + f'<figcaption>The cover scene for {e(book["title"])}.</figcaption></figure><div class="prose"><p class="eyebrow">Behind the Legend</p><h2>Fiction first.<br>The record after.</h2><p>The novel is followed by a separate essay exploring the legend, the historical record and the choices made for the fiction.</p><p>Read the story first, then discover the historical accounts and local traditions that helped shape it.</p><a class="text-link" href="{link(current, home_path(option))}#behind-the-legend">About Behind the Legend</a></div></div></section>'
+    if folklore:
+        body += folklore_section(folklore)
     page(current, option, book['title'], body, book)
 
 

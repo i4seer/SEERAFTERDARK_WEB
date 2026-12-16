@@ -22,6 +22,32 @@
       "blurb": {
         "Paul had a chip in a front tooth.": "David had chipped Paul’s right front tooth back in June when he caught him across the mouth with the reel on his fishing pole."
       }
+    },
+    "folklore": {
+      "title": "The Michigan Dogman",
+      "paragraphs": [
+        "One telling puts the Dogman in the logging woods of Wexford County, Michigan, in the late 1880s. They say he stands seven feet tall on his hind legs and comes back in years that end in seven.",
+        "On April Fools’ Day in 1987, a Traverse City radio station played Steve Cook’s song “The Legend.” Cook remembers getting a call from a man who said he’d been fishing on the Muskegon River in 1937 when a pack of dogs circled him. One of them stood up to get a look at him.",
+        "The man told Cook he’d gone fifty years without telling his own family. Then he told the fellow who wrote the song.",
+        "The Mercer brothers, the orchard and the whistle the boys shared are B. Carter’s inventions."
+      ],
+      "sources": [
+        {
+          "label": "The Michigan DNR’s Wildtalk podcast",
+          "url": "https://michigandnr.buzzsprout.com/1808556/episodes/9281304-the-legend-of-the-michigan-dogman",
+          "note": "Rachel Clark of the Michigan History Center traces the Wexford County stories and explains where the sevens come in."
+        },
+        {
+          "label": "Steve Cook on WCMU Public Media",
+          "url": "https://www.wcmu.org/local-regional-news/2023-10-31/dog-man-story-starts-as-song-continues-as-legend",
+          "note": "Hear Cook tell Tina Sawyer about the morning the song aired and the fisherman who called the station."
+        },
+        {
+          "label": "Frank Holes Jr.’s interview with Steve Cook",
+          "url": "https://griswoldmountain.com/SteveCook_interview.htm",
+          "note": "Read how Cook drew on stories from around the country to imagine the creature in his song."
+        }
+      ]
     }
   },
   {
@@ -42,7 +68,34 @@
     "cover": "assets/covers/the-van-meter-visitor.webp",
     "scene": "assets/scenes/the-van-meter-visitor.webp",
     "thumb": "assets/scenes/the-van-meter-visitor-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book02\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book02\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "The lights over Van Meter",
+      "paragraphs": [
+        "Early on September 29, 1903, an Iowa farm implement dealer named U. G. Griffith reportedly saw a light over a building in Van Meter. It might’ve been a man up on the roof with a lantern. Then the light went over to the next roof.",
+        "In the account the town tells today, Dr. Olcott got a look at what carried the light. Outside his office stood a winged creature with a glowing horn on its head. The search led out of town to an abandoned coal mine.",
+        "There’s a plaster cast of a footprint you can see at the Visitor festival. Before you start figuring how big a foot it took to make that impression, the library has a word of caution. The original cast disappeared. An artist made the one you see today.",
+        "B. Carter invented June Calder, Buttonwood Street and the workings beneath the houses."
+      ],
+      "sources_heading": "Further reading",
+      "sources": [
+        {
+          "label": "Van Meter Public Library",
+          "url": "https://www.vanmeter.lib.ia.us/resources/van-meter-visitor-legend-and-mascot",
+          "note": "Follow the town’s account from Griffith’s rooftop light to the old mine, and see what became of the footprint."
+        },
+        {
+          "label": "Iowa History Journal",
+          "url": "https://iowahistoryjournal.com/publishers-perspective-urban-myths-legends-and-folklore-abound-during-the-halloween-holiday/",
+          "note": "Read what the Des Moines Daily News reported in October 1903 about the noise coming from the mine."
+        },
+        {
+          "label": "Iowa’s coal mine maps",
+          "url": "https://programs.iowadnr.gov/maps/CoalMines/About",
+          "note": "The state explains why it can sometimes put a dot on a map for a mine without knowing how far the tunnels ran."
+        }
+      ]
+    }
   },
   {
     "number": 3,
@@ -62,7 +115,34 @@
     "cover": "assets/covers/the-mothman.webp",
     "scene": "assets/scenes/the-mothman.webp",
     "thumb": "assets/scenes/the-mothman-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book03\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book03\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "The Mothman of Point Pleasant",
+      "paragraphs": [
+        "On the night of November 15, 1966, two couples out for a drive near Point Pleasant, West Virginia, saw a pair of eyes shine red in their headlights. They told the paper a tall figure with wings had followed their car toward town.",
+        "Imagine riding in the back seat of that car and feeling the driver slow down to make a turn. According to Steve Mallette, they’d made it all the way downtown when they turned around and went back.",
+        "Thirteen months later, the Silver Bridge collapsed at Point Pleasant. Forty-six people died. Some came to believe the Mothman had been a warning. Federal investigators traced the collapse to a fracture in a steel link in one of the bridge’s suspension chains.",
+        "B. Carter gave Ruth Clay a van full of passengers and a crossing of her own. Barlow Ferry belongs to the novel."
+      ],
+      "sources_heading": "Further reading",
+      "sources": [
+        {
+          "label": "The November 16 newspaper account",
+          "url": "https://fringeparanormal.wordpress.com/2011/07/28/1161/",
+          "note": "In this later transcription at Fringe Paranormal, look for Steve Mallette’s account of the drive back out of town."
+        },
+        {
+          "label": "West Virginia Public Broadcasting",
+          "url": "https://wvpublic.org/story/arts-culture/from-mothman-to-the-silver-bridge-13-months-in-the-life-of-a-local-journalist/",
+          "note": "Follow local reporter Mary Hyre through the thirteen months between the sighting and the loss of the bridge."
+        },
+        {
+          "label": "The Silver Bridge investigation",
+          "url": "https://www.ntsb.gov/investigations/pages/80267.aspx",
+          "note": "The National Transportation Safety Board explains what happened at the Ohio end of the bridge on December 15, 1967."
+        }
+      ]
+    }
   },
   {
     "number": 4,
@@ -82,7 +162,34 @@
     "cover": "assets/covers/the-bell-witch.webp",
     "scene": "assets/scenes/the-bell-witch.webp",
     "thumb": "assets/scenes/the-bell-witch-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book04\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book04\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "The voice at the Bell farm",
+      "paragraphs": [
+        "People used to come quite a distance to hear the Bell Witch talk. According to a letter printed in 1856, some came fifty miles. There were so many of them, night after night, that John Bell’s family nearly ran out of food.",
+        "The Bells farmed along the Red River near present-day Adams, Tennessee. In that early telling, a visitor might hear somebody speaking from under the floor and a little later hear the same voice up on the roof.",
+        "By the time Martin Van Buren Ingram published his account in 1894, the voice could repeat two sermons preached thirteen miles apart at the same hour. Who was there to say it got both of them right? Ingram says the two preachers were.",
+        "Fran Pike, her mother and the house where their family hears a familiar voice belong to B. Carter’s novel."
+      ],
+      "sources_heading": "Further reading",
+      "sources": [
+        {
+          "label": "The Tennessee Ghost",
+          "url": "https://twicetold.org/documents/new-england-farmer-1856-tennessee-ghost/",
+          "note": "Read the unsigned letter as it appeared in the New England Farmer in 1856, long after John Bell’s death."
+        },
+        {
+          "label": "Tennessee Encyclopedia",
+          "url": "https://tennesseeencyclopedia.net/entries/bell-witch/",
+          "note": "William T. Turner introduces the Bell family and the place near Adams where the stories are set."
+        },
+        {
+          "label": "Ingram’s account of the Bell Witch (PDF)",
+          "url": "https://fieldreportarchive.com/source/ingram_bell_witch.pdf",
+          "note": "Turn to pages 36 and 37 of this collection for the Sunday the voice preached twice."
+        }
+      ]
+    }
   },
   {
     "number": 5,
@@ -102,7 +209,34 @@
     "cover": "assets/covers/the-lost-ship.webp",
     "scene": "assets/scenes/the-lost-ship.webp",
     "thumb": "assets/scenes/the-lost-ship-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book05\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book05\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "The last voyage of the Thomas Hume",
+      "paragraphs": [
+        "In May 1891, two empty lumber schooners left Chicago together, bound for Muskegon. When a squall came up on Lake Michigan, the Rouse Simmons turned back. The Thomas Hume kept going.",
+        "Two days later the Simmons set out again. Her crew expected to find the Hume tied up at the dock when they got home. That was how they found out she was missing.",
+        "One story had the captain putting in at another port and giving the schooner a fresh coat of paint and a new name. More than a century later, an old photograph helped researchers put her name to a wreck on the bottom of the lake. The cabin was gone. The cook’s stove was still sitting on the beams.",
+        "The watch Ben Arlen recognizes on the wreck belongs to the novel. B. Carter invented the Arlen family and both fishing trips."
+      ],
+      "sources_heading": "Pictures and further reading",
+      "sources": [
+        {
+          "label": "Michigan Shipwreck Research Association",
+          "url": "https://www.michiganshipwrecks.org/shipwrecks-2/shipwreck-categories/shipwrecks-found/thomas%20hume",
+          "note": "Read Elizabeth Sherman’s account of the two schooners and see photographs of the Hume taken underwater."
+        },
+        {
+          "label": "Manitowoc County newspaper archive",
+          "url": "https://2manitowoc.com/~twomanit/shipwrks2.html",
+          "note": "Find “Thomas Hume” on the page for the search in 1891 and the 2008 story about the photograph that helped identify her."
+        },
+        {
+          "label": "The wreck in 3D",
+          "url": "https://3dshipwrecks.org/shipwreck-thomas-hume/",
+          "note": "Explore the model at 3DShipwrecks and check the site description for the stove, the anchors and the steering gear."
+        }
+      ]
+    }
   },
   {
     "number": 6,
@@ -122,7 +256,34 @@
     "cover": "assets/covers/the-jersey-devil.webp",
     "scene": "assets/scenes/the-jersey-devil.webp",
     "thumb": "assets/scenes/the-jersey-devil-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book06\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book06\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "Mother Leeds and the Jersey Devil",
+      "paragraphs": [
+        "In the New Jersey Pine Barrens, Mother Leeds is supposed to have given birth to the Devil himself. In some tellings he was her thirteenth child. How long she kept him at home depends on who’s telling you the story.",
+        "In a story printed in 1859, the baby had a horse’s head, a pair of bat’s wings and a tail like a snake’s. He went out the window the night he was born. In another telling, his mother took care of him for the rest of her life. Only after she died did he fly off into the swamps.",
+        "By January 1909, people in Camden were finding hoofprints in the snow behind their houses. A few men on the East Side planned to catch the Devil and put him on exhibition. They were still short one Devil, but they’d settled on the price. A nickel.",
+        "In the novel, Nell Gandy knows exactly what it costs to put a Jersey Devil on display. B. Carter invented Nell, her father’s shop and the attraction at Lantern Grove."
+      ],
+      "sources_heading": "Further reading",
+      "sources": [
+        {
+          "label": "In the Pines",
+          "url": "https://www.gutenberg.org/cache/epub/11727/pg11727-images.html",
+          "note": "Look for “Leeds’s devil” in the May 1859 Atlantic Monthly. The storyteller sets the birth back in 1735."
+        },
+        {
+          "label": "New Jersey Historical Society",
+          "url": "https://jerseyhistory.org/legend-of-the-new-jersey-devil/",
+          "note": "Compare the different stories of the thirteenth child, including the one where he stays with his mother."
+        },
+        {
+          "label": "The Camden Daily Courier",
+          "url": "https://camdenhistory.com/news-articles/police-captain-visited-by-devil",
+          "note": "Read the January 21, 1909, report at Camden History. The men with the nickel show turn up in the last sentence."
+        }
+      ]
+    }
   },
   {
     "number": 7,
@@ -142,7 +303,33 @@
     "cover": "assets/covers/the-missing-trail.webp",
     "scene": "assets/scenes/the-missing-trail.webp",
     "thumb": "assets/scenes/the-missing-trail-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book07\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book07\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "The Bennington Triangle",
+      "paragraphs": [
+        "You might know somebody half a block away by the way they walk. How would you describe that walk to a stranger?",
+        "Somebody had to do it for Paula Jean Welden. On December 1, 1946, the eighteen-year-old Bennington College student went for a hike in southern Vermont and never came home. The FBI’s search notice described the length of her stride and the spring in her step. It also said she played guitar, made dolls and collected seashells.",
+        "Hers was one of five disappearances between 1945 and 1950 that people would come to tell together. The name came much later. In 1992, Vermont writer Joseph Citro called the area the Bennington Triangle.",
+        "Art Keene, the Coomb property and the extra stretch of trail are fictional. B. Carter’s story leaves the real families’ questions open."
+      ],
+      "sources": [
+        {
+          "label": "The FBI search notice (PDF)",
+          "url": "https://leb.fbi.gov/file-repository/archives/february-1947.pdf#page=19",
+          "note": "On printed pages 17 and 18 of the February 1947 bulletin, read what the people looking for Paula hoped a stranger might remember."
+        },
+        {
+          "label": "Vermont Public’s Brave Little State",
+          "url": "https://www.vermontpublic.org/podcast/brave-little-state/2025-03-06/the-bennington-triangle-how-5-mysterious-disappearances-developed-a-cult-following-online",
+          "note": "Hear Joseph Citro recall naming the Triangle and visit the Bennington Museum’s files on the search."
+        },
+        {
+          "label": "Community News Service",
+          "url": "https://vtcommunitynews.org/2026/08/13/how-the-mysterious-bennington-triangle-came-to-be/",
+          "note": "Kyle Neece follows the separate cases through five years, then walks the trail up Glastenbury Mountain."
+        }
+      ]
+    }
   },
   {
     "number": 8,
@@ -162,7 +349,34 @@
     "cover": "assets/covers/the-black-eyed-children.webp",
     "scene": "assets/scenes/the-black-eyed-children.webp",
     "thumb": "assets/scenes/the-black-eyed-children-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book08\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book08\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "The boys at the car window",
+      "paragraphs": [
+        "Brian Bethel had parked near a movie theater in Abilene, Texas, to write a check by the light of the marquee. In a story he shared online in 1997, two boys knocked on his window. They wanted a ride home to get the money to see a movie.",
+        "Bethel asked which one. Then he checked the marquee and the clock in his car. The last showing of Mortal Kombat had started an hour ago.",
+        "One boy said they couldn’t get in until Bethel let them in. Bethel caught himself reaching for the lock. He pulled his hand back, looked up again and saw that the boys’ eyes were black all the way across.",
+        "The question of permission was there in the early telling. B. Carter invented the Lantern Court motel and gave Irene a passkey to somebody else’s room."
+      ],
+      "sources_heading": "Further reading",
+      "sources": [
+        {
+          "label": "Brian Bethel’s 1997 account",
+          "url": "https://groups.google.com/g/alt.folklore.ghost-stories/c/HFXkIXeq9ec",
+          "note": "Read the archived Usenet post. August 28 is the date on the message. Bethel had already told the story elsewhere."
+        },
+        {
+          "label": "Bethel answers readers’ questions",
+          "url": "https://groups.google.com/g/alt.folklore.ghost-stories/c/qgnTmOoiR_8",
+          "note": "In a note written in 2000, Bethel explains how his story circulated and what he still couldn’t explain about the boys."
+        },
+        {
+          "label": "The Portland discussion",
+          "url": "https://groups.google.com/g/alt.folklore.ghost-stories/c/sYKKEkeUrGs/m/ZkBPCbHgh-cJ",
+          "note": "A thread headed “Portland, Oregon” opens with the same Texas encounter. Look for the change of storyteller farther down."
+        }
+      ]
+    }
   },
   {
     "number": 9,
@@ -182,7 +396,33 @@
     "cover": "assets/covers/the-flatwoods-monster.webp",
     "scene": "assets/scenes/the-flatwoods-monster.webp",
     "thumb": "assets/scenes/the-flatwoods-monster-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book09\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book09\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "The figure on the hill",
+      "paragraphs": [
+        "A game of football broke up around dusk on September 12, 1952, when some boys in Flatwoods, West Virginia, saw a streak of fire cross the sky. They thought something had come down just over a hill. Seven people went up to see, among them a local mother named Mrs. May.",
+        "The way the story goes, somebody swung a flashlight to the left and caught a tall figure coming toward them. It had a red face with a point high above it, like the ace of spades.",
+        "A New York artist drew what Mrs. May described. You can get an idea of how well people know that outline by looking at what somebody used to make a life-size monster for the museum in Sutton. A green graduation gown, some plastic pipe and a red pizza pan did the job.",
+        "B. Carter set the Jarrett family’s show on a different hill, seventy-five years later. The Turnmill and the trouble onstage belong to the novel."
+      ],
+      "sources": [
+        {
+          "label": "The West Virginia Encyclopedia",
+          "url": "https://www.wvencyclopedia.org/entries/2127",
+          "note": "Buddy Griffin recounts the walk up the hill and what the group reported seeing in the flashlight beam."
+        },
+        {
+          "label": "The 1952 drawing",
+          "url": "https://braxtonwv.org/the-original-1952-flatwoods-monster-drawing-found/",
+          "note": "See the sketch a New York artist made from Mrs. May’s description. The original turned up again in Braxton County."
+        },
+        {
+          "label": "West Virginia Public Broadcasting",
+          "url": "https://wvpublic.org/story/arts-culture/the-w-va-monster-that-crept-into-international-pop-culture/",
+          "note": "Join Caitlin Tan at the Flatwoods Monster Museum for a look at the homemade figures and a song about the encounter."
+        }
+      ]
+    }
   },
   {
     "number": 10,
@@ -202,6 +442,33 @@
     "cover": "assets/covers/the-devils-footprints.webp",
     "scene": "assets/scenes/the-devils-footprints.webp",
     "thumb": "assets/scenes/the-devils-footprints-thumb.webp",
-    "source_copy": "C:\\SEERAFTERDARK\\book10\\images-print\\cover-copy.txt"
+    "source_copy": "C:\\SEERAFTERDARK\\book10\\images-print\\cover-copy.txt",
+    "folklore": {
+      "title": "Hoofprints in the Devon snow",
+      "paragraphs": [
+        "On the morning of February 9, 1855, people in southern Devon, England, found marks in fresh snow that reminded them of a donkey’s hoof. In Dawlish the tracks ran through the churchyard, right between the graves.",
+        "Then there were the gardens. The local paper reported tracks inside walls twelve feet high. Whoever went out to look had taken the trouble to check the shrubs. There wasn’t a broken branch to show where anything had landed.",
+        "How far did the visitor walk that night? One writer figured more than a hundred miles. To get that far you have to give every set of prints in all those towns to the same traveler.",
+        "For the novel, B. Carter moved the tracks to Michigan’s Keweenaw Peninsula and put Gus Ranta behind the wheel of a snowplow. Lantern Row and the people along his route are fictional."
+      ],
+      "sources_heading": "Further reading",
+      "sources": [
+        {
+          "label": "The Devil’s Hoofmarks (PDF)",
+          "url": "https://www.mikedash.com/_files/ugd/7bb090_66790852b3184a3fb79aeb861444541b.pdf#page=21",
+          "note": "Mike Dash collected the early accounts. Start on page 21 and see how far apart the first two papers put the tracks."
+        },
+        {
+          "label": "Basildon Heritage (PDF)",
+          "url": "https://www.basildonheritage.org.uk/media/other/4247/BOOKLET-JN-THEDEVILSHOOFPRINTS.pdf",
+          "note": "Compare the 1855 illustration on page 3 with the explanations people proposed, including a badger."
+        },
+        {
+          "label": "Keweenaw National Historical Park",
+          "url": "https://www.nps.gov/articles/keweenaw.htm",
+          "note": "Visit the Michigan side of the story. The National Park Service describes how the copper companies shaped life at home as well as at work."
+        }
+      ]
+    }
   }
 ]

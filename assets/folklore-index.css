@@ -1,0 +1,54 @@
+/* Homepage index for the original folklore on the individual book pages. */
+.folklore-index .eyebrow {
+  margin-bottom: 12px;
+}
+.folklore-index ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 2 14rem;
+  column-gap: 28px;
+}
+.folklore-index li {
+  break-inside: avoid;
+  border-top: 1px solid #ece6d638;
+}
+.folklore-index a {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 0;
+  min-height: 46px;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.folklore-index a span:last-child {
+  text-decoration: underline #d8b18399;
+  text-underline-offset: 4px;
+}
+.folklore-index .number {
+  color: var(--accent);
+  font: 700 .74rem/1.5 var(--sans);
+  letter-spacing: .08em;
+}
+@media (min-width: 851px) {
+  #behind-the-legend .feature-split {
+    grid-template-columns: minmax(0, 1fr) minmax(476px, 1fr);
+  }
+  #behind-the-legend figure img {
+    min-height: 380px;
+  }
+}
+@media (min-width: 851px) and (max-width: 1100px) {
+  #behind-the-legend h2 {
+    font-size: 2.65rem;
+  }
+}
+@media (max-width: 850px) {
+  #behind-the-legend h2 {
+    font-size: clamp(1.625rem, 8.4vw, 2.9rem);
+  }
+  #behind-the-legend figure {
+    order: 1;
+  }
+}
