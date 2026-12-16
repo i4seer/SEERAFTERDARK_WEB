@@ -2,7 +2,8 @@
   {
     "number": 1,
     "title": "The Dogman",
-    "slug": "the-dogman",
+    "slug": "dogman",
+    "legacy_slug": "the-dogman",
     "external_links_new_tab": true,
     "narrator": "David Mercer",
     "fear": "Woods and pursuit",
@@ -54,7 +55,8 @@
   {
     "number": 2,
     "title": "The Van Meter Visitor",
-    "slug": "the-van-meter-visitor",
+    "slug": "van-meter-visitor",
+    "legacy_slug": "the-van-meter-visitor",
     "narrator": "June Calder",
     "fear": "Subterranean siege",
     "accent": "#a0bcaa",
@@ -101,7 +103,8 @@
   {
     "number": 3,
     "title": "The Mothman",
-    "slug": "the-mothman",
+    "slug": "mothman",
+    "legacy_slug": "the-mothman",
     "narrator": "Ruth Clay",
     "fear": "Memory and entrapment",
     "accent": "#c27067",
@@ -148,7 +151,8 @@
   {
     "number": 4,
     "title": "The Bell Witch",
-    "slug": "the-bell-witch",
+    "slug": "bell-witch",
+    "legacy_slug": "the-bell-witch",
     "narrator": "Fran Pike",
     "fear": "Domestic possession",
     "accent": "#c2a3c4",
@@ -195,7 +199,8 @@
   {
     "number": 5,
     "title": "The Lost Ship",
-    "slug": "the-lost-ship",
+    "slug": "lost-ship",
+    "legacy_slug": "the-lost-ship",
     "narrator": "Ben Arlen",
     "fear": "Deep-water haunting",
     "accent": "#8bc0cf",
@@ -242,7 +247,8 @@
   {
     "number": 6,
     "title": "The Jersey Devil",
-    "slug": "the-jersey-devil",
+    "slug": "jersey-devil",
+    "legacy_slug": "the-jersey-devil",
     "narrator": "Nell Gandy",
     "fear": "Carnival creature",
     "accent": "#a9b6c0",
@@ -289,7 +295,8 @@
   {
     "number": 7,
     "title": "The Missing Trail",
-    "slug": "the-missing-trail",
+    "slug": "missing-trail",
+    "legacy_slug": "the-missing-trail",
     "narrator": "Art Keene",
     "fear": "Wilderness nightmare",
     "accent": "#d1b263",
@@ -335,7 +342,8 @@
   {
     "number": 8,
     "title": "The Black-Eyed Children",
-    "slug": "the-black-eyed-children",
+    "slug": "black-eyed-children",
+    "legacy_slug": "the-black-eyed-children",
     "narrator": "Irene Solis",
     "fear": "Threshold invasion",
     "accent": "#acb9df",
@@ -382,7 +390,8 @@
   {
     "number": 9,
     "title": "The Flatwoods Monster",
-    "slug": "the-flatwoods-monster",
+    "slug": "flatwoods-monster",
+    "legacy_slug": "the-flatwoods-monster",
     "narrator": "Wes Jarrett",
     "fear": "Body horror",
     "accent": "#bacc80",
@@ -428,7 +437,8 @@
   {
     "number": 10,
     "title": "The Devil’s Footprints",
-    "slug": "the-devils-footprints",
+    "slug": "devils-footprints",
+    "legacy_slug": "the-devils-footprints",
     "narrator": "Gus Ranta",
     "fear": "Winter survival",
     "accent": "#b1cae9",

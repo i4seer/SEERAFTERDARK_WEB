@@ -93,7 +93,7 @@ def catalog_page(option):
 
 def legacy_redirect(current, target):
     destination = link(current, target)
-    save(current, f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url={e(destination)}"><title>Seer After Dark</title></head><body><p><a href="{e(destination)}">Continue to Seer After Dark</a></p></body></html>''')
+    save(current, f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><script>window.location.replace({json.dumps(destination)} + window.location.search + window.location.hash);</script><noscript><meta http-equiv="refresh" content="0;url={e(destination)}"></noscript><title>Seer After Dark</title></head><body><p><a href="{e(destination)}">Continue to Seer After Dark</a></p></body></html>''')
 
 
 def save(path, text):
@@ -208,10 +208,14 @@ if __name__ == '__main__':
     catalog_page(DESIGN)
     for book in BOOKS:
         book_page(DESIGN, book)
+        # Keep printed links and bookmarks pointing to the right folklore section.
+        if book.get('legacy_slug'):
+            legacy_redirect(f'books/{book["legacy_slug"]}/index.html', book_path(DESIGN, book))
     for old_option in ['the-night-road', 'collected-accounts', 'the-last-light']:
         legacy_redirect(f'options/{old_option}/index.html', 'index.html')
         for book in BOOKS:
-            legacy_redirect(f'options/{old_option}/books/{book["slug"]}.html', book_path(DESIGN, book))
+            preview_slug = book.get('legacy_slug', book['slug'])
+            legacy_redirect(f'options/{old_option}/books/{preview_slug}.html', book_path(DESIGN, book))
     base = SITE.get('base_url', '').rstrip('/')
     if base:
         paths = ['index.html', catalog_path()] + [book_path(DESIGN, book) for book in BOOKS]

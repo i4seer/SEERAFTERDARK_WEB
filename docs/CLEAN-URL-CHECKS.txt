@@ -1,30 +1,19 @@
-CLEAN WEBSITE URLS — 15 DECEMBER 2026
+SEER AFTER DARK BOOK URLS
 
-Public root: https://afterdark.i4seer.com/
-Catalog: https://afterdark.i4seer.com/books/
-Book pages: https://afterdark.i4seer.com/books/<book-slug>/
+The catalog is at https://afterdark.i4seer.com/books/.
+Each book uses the title without the initial “The” in its address.
+For example, The Dogman is at https://afterdark.i4seer.com/books/dogman/.
+Its source list is at https://afterdark.i4seer.com/books/dogman/#original-folklore.
 
-The index.html files remain the static directory entry files on disk.
-All generated page links, canonical URLs, social/structured page URLs and
-sitemap entries use clean directory URLs. Assets use root-relative paths.
-The sitemap contains twelve public routes; thirty-three former preview
-pages point to their matching clean destinations.
+The slug in data/books.json controls the public directory, links, canonical
+URL, social and structured URLs, and sitemap entry. Keep the legacy_slug
+for previously published addresses and the original preview filenames.
+The book title and artwork filenames are independent of the public slug.
 
-Automated check:
-python scripts/verify_site.py
-PASS: all twelve public routes, all thirty-three preview redirect targets,
-local assets, section anchors, canonical/social/structured URLs and sitemap.
+Each old address opens a redirect page that keeps the query string and
+fragment in browsers with JavaScript enabled. A refresh and an ordinary
+link point to the new page when JavaScript is unavailable.
 
-Web-server browser checks:
-- Opening /index.html lands on /.
-- The books menu lands on /books/.
-- Clicking The Dogman opens /books/the-dogman/ with its artwork and theme.
-- Opening /books/the-dogman/index.html?source=legacy#main lands on
-  /books/the-dogman/?source=legacy#main.
-- Opening /books lands on /books/, the static server's directory URL.
-- An old Collected Accounts preview book link opens /books/the-mothman/.
-
-The browser normalization of explicit index filenames uses JavaScript.
-The same content remains available at the old filename when JavaScript is
-unavailable, and its canonical URL identifies the clean directory address.
-No Git operations, deployment, GitHub settings or DNS changes were made.
+Run python scripts/build_site.py to regenerate the pages.
+Run python scripts/verify_site.py to check the public pages, former book
+addresses, local links, folklore anchors, metadata and sitemap.

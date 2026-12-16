@@ -84,6 +84,20 @@ for path, page in pages.items():
             errors.append(f'{path}: missing anchor {ref}')
 
 public = {path: page for path, page in pages.items() if not page.redirect}
+books = json.loads((ROOT / 'data/books.json').read_text(encoding='utf-8'))
+for book in books:
+    slug = book['slug']
+    route = f'/books/{slug}/'
+    detail = ROOT / 'books' / slug / 'index.html'
+    if slug.startswith('the-') or detail not in public:
+        errors.append(f'{slug}: expected a short public book route')
+    if book.get('legacy_slug'):
+        old = ROOT / 'books' / book['legacy_slug'] / 'index.html'
+        if old not in pages or not pages[old].redirect or route not in pages[old].refs:
+            errors.append(f'{slug}: former book URL must redirect to {route}')
+    if book.get('folklore') and route + '#original-folklore' not in pages[ROOT / 'index.html'].refs:
+        errors.append(f'{slug}: missing direct folklore link on homepage')
+
 expected = set()
 for path, page in public.items():
     relative = path.relative_to(ROOT).as_posix()
@@ -101,4 +115,4 @@ if len(entries) != len(expected) or set(entries) != expected:
     errors.append('Sitemap does not match the clean public routes.')
 if errors:
     raise SystemExit('\n'.join(errors))
-print(f'PASS: {len(public)} clean public routes, {len(pages) - len(public)} preview redirects, all local targets, canonical/social/structured URLs and sitemap entries.')
+print(f'PASS: {len(public)} clean public routes, {len(pages) - len(public)} redirects, all local targets, canonical/social/structured URLs and sitemap entries.')
