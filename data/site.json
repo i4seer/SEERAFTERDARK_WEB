@@ -2,10 +2,40 @@
   "name": "Seer After Dark",
   "author": "B. Carter",
   "publisher": "Seer Press",
-  "source_project": "C:\\SEERAFTERDARK",
-  "status_note": "Publication details to be announced. No published editions or dates are confirmed in the source project.",
+  "source_project": "C:\\SeerPress\\SEERAFTERDARK",
+  "status_note": "Publication details for The Dogman have not been announced.",
   "base_url": "https://afterdark.i4seer.com",
-  "phase": "Selected Collected Accounts; prepared locally for owner deployment.",
-  "selected_design": "collected-accounts",
-  "selected_date": "2026-12-15"
+  "phase": "Book 01 feature and two development summaries.",
+  "selected_design": "the-dogman",
+  "selected_date": "2026-12-27",
+  "retired_routes": [
+    {
+      "slug": "bell-witch",
+      "legacy_slug": "the-bell-witch"
+    },
+    {
+      "slug": "lost-ship",
+      "legacy_slug": "the-lost-ship"
+    },
+    {
+      "slug": "jersey-devil",
+      "legacy_slug": "the-jersey-devil"
+    },
+    {
+      "slug": "missing-trail",
+      "legacy_slug": "the-missing-trail"
+    },
+    {
+      "slug": "black-eyed-children",
+      "legacy_slug": "the-black-eyed-children"
+    },
+    {
+      "slug": "flatwoods-monster",
+      "legacy_slug": "the-flatwoods-monster"
+    },
+    {
+      "slug": "devils-footprints",
+      "legacy_slug": "the-devils-footprints"
+    }
+  ]
 }

@@ -89,14 +89,26 @@ for book in books:
     slug = book['slug']
     route = f'/books/{slug}/'
     detail = ROOT / 'books' / slug / 'index.html'
-    if slug.startswith('the-') or detail not in public:
-        errors.append(f'{slug}: expected a short public book route')
+    summary = book.get('status') == 'in_development'
+    target = '/books/#' + slug if summary else route
+    if summary:
+        if (detail not in pages or not pages[detail].redirect or target not in pages[detail].refs
+                or slug not in pages[ROOT / 'books/index.html'].ids):
+            errors.append(f'{slug}: development route must lead to its catalog summary')
+    elif detail not in public:
+        errors.append(f'{slug}: missing featured book page')
     if book.get('legacy_slug'):
         old = ROOT / 'books' / book['legacy_slug'] / 'index.html'
-        if old not in pages or not pages[old].redirect or route not in pages[old].refs:
-            errors.append(f'{slug}: former book URL must redirect to {route}')
+        if old not in pages or not pages[old].redirect or target not in pages[old].refs:
+            errors.append(f'{slug}: former book URL must redirect to {target}')
     if book.get('folklore') and route + '#original-folklore' not in pages[ROOT / 'index.html'].refs:
         errors.append(f'{slug}: missing direct folklore link on homepage')
+
+for book in json.loads((ROOT / 'data/site.json').read_text(encoding='utf-8'))['retired_routes']:
+    for slug in (book['slug'], book['legacy_slug']):
+        old = ROOT / 'books' / slug / 'index.html'
+        if old not in pages or not pages[old].redirect or '/books/' not in pages[old].refs:
+            errors.append(f'{slug}: retired book must lead to the catalog')
 
 expected = set()
 for path, page in public.items():

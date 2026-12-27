@@ -108,7 +108,7 @@ def update(root=None):
     host = urlsplit(site['base_url']).hostname
     preview = render_promotion(root, config)
     css = '/assets/seer-collections/collections.css'
-    version = hashlib.sha256((root / css.lstrip('/')).read_bytes()).hexdigest()[:12]
+    version = hashlib.sha256((root / css.lstrip('/')).read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:12]
     css_tag = f'<link rel="stylesheet" data-seer-collections href="{css}?v={version}">'
     processed = promoted = 0
     for directory, folders, names in os.walk(root):
