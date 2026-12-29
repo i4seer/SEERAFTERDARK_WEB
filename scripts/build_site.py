@@ -3,6 +3,7 @@ import hashlib
 import html
 import json
 from pathlib import Path
+from author_section import render_author_note, update_author_sections
 
 from update_collections import render_promotion, update as update_discovery
 
@@ -126,7 +127,7 @@ def collector():
 
 
 def author():
-    return '''<section class="section" id="about"><div class="shell author-grid"><div class="quote-block"><p class="eyebrow">B. Carter · Seer Press</p><blockquote>“I write the kind of books I enjoy — full of wonder, big questions, and just enough answers to keep the pages turning.”</blockquote><a class="text-link" href="https://i4seer.com/about/">About the author</a></div><div class="prose"><p class="eyebrow">The collection</p><h2>Familiar places.<br>Lasting fear.</h2><p>Seer After Dark takes legends and strange encounters into the lives of people with families, work and good reasons to keep listening when they should leave.</p><p>Each novel has its own narrator, setting and complete story. The books are written for adult readers and include supernatural danger, psychological horror and consequential violence.</p><a class="text-link" href="mailto:seer@i4seer.com">Contact Seer Press</a></div></div></section>'''
+    return render_author_note(ROOT) + '''<section class="section sp-author-followup"><div class="shell"><div class="prose"><p class="eyebrow">The collection</p><h2>Familiar places.<br>Lasting fear.</h2><p>Seer After Dark takes legends and strange encounters into the lives of people with families, work and good reasons to keep listening when they should leave.</p><p>Each novel has its own narrator, setting and complete story. The books are written for adult readers and include supernatural danger, psychological horror and consequential violence.</p><a class="text-link" href="mailto:seer@i4seer.com">Contact Seer Press</a></div></div></section>'''
 
 
 def folklore_section(folklore):
@@ -195,3 +196,4 @@ def build():
 
 if __name__ == '__main__':
     build()
+    update_author_sections(ROOT)
