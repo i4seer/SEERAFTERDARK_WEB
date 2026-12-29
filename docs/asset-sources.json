@@ -4,8 +4,8 @@
     {
       "source": "book01/kdp-export/the-dogman-cover-front.jpg",
       "output": "assets/covers/the-dogman.webp",
-      "source_sha256": "bc7f3dafb8f6ddf0489350967135756e71fa52a2ab993c30a1e9362c846fd324",
-      "output_sha256": "3f886b0d429ef7ee4aa1fb5ca096c70a8e3d1c4675ae3e075521fdcae982204b",
+      "source_sha256": "7316dee4dd4cde6f5e58744520b4b1bd003e8ed0eedcdce55617a34b1eea4d48",
+      "output_sha256": "006514f55bde4b52c027172ccc1946ad91fd564389dfa53d946cff1fec6053b6",
       "dimensions": [
         1100,
         1698
@@ -14,8 +14,8 @@
     {
       "source": "book01/kdp-export/the-dogman-cover-front.jpg",
       "output": "assets/covers/the-dogman-front.jpg",
-      "source_sha256": "bc7f3dafb8f6ddf0489350967135756e71fa52a2ab993c30a1e9362c846fd324",
-      "output_sha256": "bc7f3dafb8f6ddf0489350967135756e71fa52a2ab993c30a1e9362c846fd324",
+      "source_sha256": "7316dee4dd4cde6f5e58744520b4b1bd003e8ed0eedcdce55617a34b1eea4d48",
+      "output_sha256": "7316dee4dd4cde6f5e58744520b4b1bd003e8ed0eedcdce55617a34b1eea4d48",
       "dimensions": [
         1600,
         2470
@@ -24,8 +24,8 @@
     {
       "source": "book01/images-print/background.png",
       "output": "assets/scenes/the-dogman.webp",
-      "source_sha256": "27cec17aec845c2837d41016bf9bd2eca76ff38251ced620017b23858c4dcbe6",
-      "output_sha256": "f3c254d5b9b13ddb916682ce31890c2e21a31f86365fa6f03e5a8a3286c2fe28",
+      "source_sha256": "9872d5129a36918900bacca756c618b787d1d99d4fb534dd7f7cde306da55f73",
+      "output_sha256": "94c00b8775700e3449733747c88e009e0e6bf88bf8edde316159bb92720f5749",
       "dimensions": [
         2000,
         1447
@@ -34,8 +34,8 @@
     {
       "source": "book01/images-print/background.png",
       "output": "assets/scenes/the-dogman-thumb.webp",
-      "source_sha256": "27cec17aec845c2837d41016bf9bd2eca76ff38251ced620017b23858c4dcbe6",
-      "output_sha256": "2f3f325c732edea59461ec100eec5e50a32fd167a14e0c3f686b5bf163c59efc",
+      "source_sha256": "9872d5129a36918900bacca756c618b787d1d99d4fb534dd7f7cde306da55f73",
+      "output_sha256": "e439cdb69a16831dfad5e67c5c44e8753a86ae2998fa759f6d6ab28289cfb1bc",
       "dimensions": [
         850,
         615

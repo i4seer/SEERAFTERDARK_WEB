@@ -1,0 +1,62 @@
+{
+  "refreshed_at": "2026-12-29T10:11:48.371671-05:00",
+  "source": "C:\\SeerPress\\SEERAFTERDARK",
+  "series": "seer-after-dark",
+  "updated_books": [
+    1
+  ],
+  "retained_books_without_new_exports": [
+    2,
+    3
+  ],
+  "assets": [
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERAFTERDARK\\book01\\kdp-export\\the-dogman-cover-front.jpg",
+      "source_sha256": "7316dee4dd4cde6f5e58744520b4b1bd003e8ed0eedcdce55617a34b1eea4d48",
+      "asset": "assets/covers/the-dogman-front.jpg",
+      "sha256": "7316dee4dd4cde6f5e58744520b4b1bd003e8ed0eedcdce55617a34b1eea4d48",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERAFTERDARK\\book01\\kdp-export\\the-dogman-cover-front.jpg",
+      "source_sha256": "7316dee4dd4cde6f5e58744520b4b1bd003e8ed0eedcdce55617a34b1eea4d48",
+      "asset": "assets/covers/the-dogman.webp",
+      "sha256": "006514f55bde4b52c027172ccc1946ad91fd564389dfa53d946cff1fec6053b6",
+      "size": [
+        1100,
+        1698
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERAFTERDARK\\book01\\images-print\\background.png",
+      "source_sha256": "9872d5129a36918900bacca756c618b787d1d99d4fb534dd7f7cde306da55f73",
+      "asset": "assets/scenes/the-dogman-thumb.webp",
+      "sha256": "e439cdb69a16831dfad5e67c5c44e8753a86ae2998fa759f6d6ab28289cfb1bc",
+      "size": [
+        850,
+        615
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERAFTERDARK\\book01\\images-print\\background.png",
+      "source_sha256": "9872d5129a36918900bacca756c618b787d1d99d4fb534dd7f7cde306da55f73",
+      "asset": "assets/scenes/the-dogman.webp",
+      "sha256": "94c00b8775700e3449733747c88e009e0e6bf88bf8edde316159bb92720f5749",
+      "size": [
+        2000,
+        1447
+      ]
+    }
+  ]
+}

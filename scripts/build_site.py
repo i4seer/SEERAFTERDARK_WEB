@@ -58,7 +58,7 @@ def chrome(current):
         active = ' aria-current="page"' if url == current else ''
         nav.append(f'<a href="{url}"{active}>{label}</a>')
     return f'''<a class="skip" href="#main">Skip to content</a><div class="chrome">
-<nav class="sp-family-nav" aria-label="Seer Press websites"><div class="sp-family-inner"><a class="sp-family-home" href="https://i4seer.com/">i4Seer Home</a><div class="sp-family-links">{family}</div><details class="sp-family-mobile"><summary>Collections</summary><div class="sp-family-menu">{family}</div></details></div></nav>
+<nav class="sp-family-nav" aria-label="Seer Press websites"><div class="sp-family-inner"><a class="sp-family-home" href="https://i4seer.com/">Seer Press</a><div class="sp-family-links">{family}</div><details class="sp-family-mobile"><summary>Collections</summary><div class="sp-family-menu">{family}</div></details></div></nav>
 <header class="masthead"><div class="shell masthead-inner">{brand()}<button class="menu-button" aria-controls="primary-nav" aria-expanded="false" type="button">Menu</button><nav id="primary-nav" class="primary-nav" aria-label="Main navigation">{''.join(nav)}</nav></div></header></div>'''
 
 
