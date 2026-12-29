@@ -55,7 +55,7 @@ def brand():
 def chrome(current):
     family = ''.join('<a href="/" aria-current="true">After Dark</a>' if name == 'After Dark' else f'<a href="{url}">{name}</a>' for name, url in FAMILY)
     nav = []
-    for label, url in [('Home', '/'), ('The books', '/books/'), ('Behind the Legend', '/#behind-the-legend'), ('The Seer', '/#the-seer'), ('About', '/#about')]:
+    for label, url in [('Home', '/'), ('The books', '/books/'), ('Behind the Legend', '/#behind-the-legend'), ('About', '/#about')]:
         active = ' aria-current="page"' if url == current else ''
         nav.append(f'<a href="{url}"{active}>{label}</a>')
     return f'''<a class="skip" href="#main">Skip to content</a><div class="chrome">
@@ -107,7 +107,7 @@ def home():
 <a class="jacket" href="{route(book)}" aria-label="Explore The Dogman">{image('cover')}</a>
 <div><p class="eyebrow">Behind the Legend</p><h2>The Michigan Dogman</h2><p class="intro">David Mercer knows his brother’s whistle. People in the logging woods of northern Michigan have their own stories about what calls after dark.</p>
 <p>After the novel, B. Carter traces the regional legend behind the orchard and the creek.</p><a class="quiet-link" href="{route(book)}#original-folklore">Read the folklore and sources <span aria-hidden="true">→</span></a></div></div></section>'''
-    body += collector() + author()
+    body += author()
     page('/', 'The Dogman and the After Dark novels', 'Adult folklore horror by B. Carter. Discover The Dogman and the next two Seer After Dark novels.',body)
 
 
@@ -122,8 +122,6 @@ def catalog():
     page('/books/', 'The books', 'The Dogman, followed by development summaries for The Van Meter Visitor and The Mothman.',body)
 
 
-def collector():
-    return '''<section class="section collector-section" id="the-seer"><div class="shell collector-grid"><div><p class="eyebrow">The Seer</p><h2>She keeps<br>the first account.</h2></div><div class="collector-copy"><p class="lede">An older woman collects the stories people are willing to give her.</p><p>She can be a passenger, a volunteer, a borrower or a neighbor. She listens. She preserves the account, even when the earliest version is the one its teller would rather change.</p><p>The Seer connects the collection quietly. She does not solve the danger, and you do not need to recognize her to read any book.</p></div></div></section>'''
 
 
 def author():
