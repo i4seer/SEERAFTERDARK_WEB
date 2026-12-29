@@ -63,7 +63,7 @@ def chrome(current):
 
 
 def footer():
-    return f'''<footer class="footer"><div class="shell"><div>{brand()}<p>Standalone adult horror by B. Carter.<br>Every legend started somewhere.</p></div><nav class="footer-links" aria-label="Publisher and contact"><a href="https://i4seer.com/series/">All Seer Press series</a><a href="https://i4seer.com/">Seer Press</a><a href="mailto:press@i4seer.com">Press &amp; rights</a><a href="mailto:authors@i4seer.com">Write to the author</a></nav></div><div class="shell footer-base">© 2026 Institute for Seer LLC · Fiction inspired by legends. Historical essays follow the stories.</div></footer>'''
+    return f'''<footer class="footer"><div class="shell"><div>{brand()}<p>Standalone adult horror by B. Carter.<br>Every legend started somewhere.</p></div><nav class="footer-links" aria-label="Publisher and contact"><a href="https://i4seer.com/series/">All Seer Press series</a><a href="https://i4seer.com/">Seer Press</a><a href="mailto:seer@i4seer.com">Press &amp; rights</a><a href="mailto:seer@i4seer.com">Write to the author</a></nav></div><div class="shell footer-base">© 2026 Institute for Seer LLC · Fiction inspired by legends. Historical essays follow the stories.</div></footer>'''
 
 
 def page(current, title, description, body, book=None):
@@ -126,7 +126,7 @@ def collector():
 
 
 def author():
-    return '''<section class="section" id="about"><div class="shell author-grid"><div class="quote-block"><p class="eyebrow">B. Carter · Seer Press</p><blockquote>“I write the kind of books I enjoy — full of wonder, big questions, and just enough answers to keep the pages turning.”</blockquote><a class="text-link" href="https://i4seer.com/about/">About the author</a></div><div class="prose"><p class="eyebrow">The collection</p><h2>Familiar places.<br>Lasting fear.</h2><p>Seer After Dark takes legends and strange encounters into the lives of people with families, work and good reasons to keep listening when they should leave.</p><p>Each novel has its own narrator, setting and complete story. The books are written for adult readers and include supernatural danger, psychological horror and consequential violence.</p><a class="text-link" href="mailto:press@i4seer.com">Contact Seer Press</a></div></div></section>'''
+    return '''<section class="section" id="about"><div class="shell author-grid"><div class="quote-block"><p class="eyebrow">B. Carter · Seer Press</p><blockquote>“I write the kind of books I enjoy — full of wonder, big questions, and just enough answers to keep the pages turning.”</blockquote><a class="text-link" href="https://i4seer.com/about/">About the author</a></div><div class="prose"><p class="eyebrow">The collection</p><h2>Familiar places.<br>Lasting fear.</h2><p>Seer After Dark takes legends and strange encounters into the lives of people with families, work and good reasons to keep listening when they should leave.</p><p>Each novel has its own narrator, setting and complete story. The books are written for adult readers and include supernatural danger, psychological horror and consequential violence.</p><a class="text-link" href="mailto:seer@i4seer.com">Contact Seer Press</a></div></div></section>'''
 
 
 def folklore_section(folklore):
